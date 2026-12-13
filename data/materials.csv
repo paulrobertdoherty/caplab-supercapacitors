@@ -1,0 +1,16 @@
+id,source,carbon,electrolyte,volts,cell_F_g,active_fraction,active_g_ml,pore_ml_g,loading_mg_cm2,max_mg_cm2,fill_ml_g,energy_cap_Wh_kg
+AC,AC,Commercial activated carbon,TEA1,2.7,21.5308642,0.95,0.65,,6.5,6.5,,
+HGF,HGF,Holey graphene framework,MIX,3.5,65.5,1,0.71,,10,10,,
+HGF-thin,HGF,Holey graphene framework (thin),MIX,3.5,74.5,1,0.71,,1,1,,
+M-IL,M,Multiscale reduced graphene oxide,IL,4,57.25,0.95,1.22,,6.1,6.1,1.74863388,104.39344262
+M-SBP,M,Multiscale reduced graphene oxide,SBP,3.4,37,0.95,1.22,,6.1,6.1,1.74863388,51.61967213
+M-TEA,M,Multiscale reduced graphene oxide,TEA12,2.7,37.5,0.95,1.22,,6.1,6.1,1.74863388,
+YP80-G,YP,76.5% YP80 in graphene,IL,4,45.25,1,0.76,,,8,,
+YP80-P,YP,YP80 + graphene powder,IL,4,38,1,0.51,,,8,,
+CAC3,CAC,Pomelo activated carbon,IL,3,32.4,0.75,0.63,,7,7,,
+CAC35,CAC,Pomelo activated carbon,IL,3.5,32.5,0.75,0.63,,,7,,
+YP50F,PET,Commercial YP50F,TEA1,2.7,17.6,0.8,,0.8,,8,,
+PET600,PET,PET-derived carbon 600,TEA1,2.7,22.6,0.8,,0.7,,8,,
+PET700,PET,PET-derived carbon 700,TEA1,2.7,25,0.8,,1,,8,,
+PET800,PET,PET-derived carbon 800,TEA1,2.7,25,0.8,,1.3,,8,,
+PET900,PET,PET-derived carbon 900,TEA1,2.7,19.5,0.8,,1.1,,8,,

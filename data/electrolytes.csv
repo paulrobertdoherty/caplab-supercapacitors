@@ -1,0 +1,6 @@
+id,name,density_g_ml,molarity
+TEA1,1 M TEABF4 in acetonitrile,0.8639,1
+TEA12,1.2 M TEABF4 in acetonitrile,0.89,1.2
+SBP,1.2 M SBPBF4 in acetonitrile,0.90,1.2
+IL,Neat EMIMBF4,1.28,6.46464646
+MIX,EMIMBF4 / acetonitrile (1:1 by mass),0.981,2.47727273

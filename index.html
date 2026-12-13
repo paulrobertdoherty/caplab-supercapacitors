@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CapLab · Supercapacitor study</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav>
+  <strong><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true">
+    <path d="M0 12H13 M13 2V22 M21 2V22 M21 12H34" stroke="currentColor" stroke-width="3.5"/>
+  </svg> CapLab</strong>
+  <a href="results/rankings.csv" download>Download results ↓</a>
+  <a href="SOURCES.md">Sources ↗</a>
+</nav></header>
+<main>
+  <section class="intro">
+    <div><p class="eyebrow">Supercapacitor study &nbsp; / &nbsp; Carbon electrodes</p>
+      <h1>Energy per kilogram</h1>
+      <p class="sub">Modeled whole pouches, including electrolyte, hardware and packaging.</p>
+    </div>
+    <label class="select">Evidence filter
+      <select id="scope">
+        <option value="reported">Published loadings only</option>
+        <option value="rankings">Include projected loadings</option>
+      </select>
+    </label>
+  </section>
+  <div id="cases" role="group" aria-label="Scenario"></div>
+  <p id="assumptions"></p>
+  <div class="columns">
+    <article class="panel">
+      <div class="barTitle"><h2>Material ranking</h2><span>Wh/kg</span></div>
+      <div id="rank"></div>
+      <p class="foot" id="count"></p>
+    </article>
+    <div>
+      <article class="panel focus" aria-live="polite" id="details"></article>
+      <article class="panel" id="mix"></article>
+      <article class="panel" id="curve"></article>
+    </div>
+  </div>
+  <article class="panel benchmarks">
+    <h2>Published whole-cell results</h2>
+    <p class="sub">Separate experiments with different discharge rates, packaging and voltage limits. Lithium-ion capacitors use a battery-type electrode.</p>
+    <div id="observed"></div>
+  </article>
+  <footer>CapLab &nbsp; / &nbsp; Static screening estimates. Voltage limits, life and power require testing.
+    <a href="README.md">Study notes ↗</a>
+  </footer>
+</main>
+<noscript>Enable JavaScript or open results/rankings.csv.</noscript>
+<script src="results/study.js"></script>
+<script src="explorer.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+type,configuration,Wh_kg,source,basis
+carbon,Holey graphene framework + EMIMBF4/acetonitrile,35.1,HGF,Parafilm-sealed 1 cm² laboratory device
+carbon,Activated carbon + TEABF4/acetonitrile,7.8,AC,Cell V including pouch
+carbon,Activated carbon + 10% ionic liquid blend,11.02,BLEND,75.07 g EDLC pouch
+lithium-ion,Activated carbon + microcrystalline hard carbon,46.7,MHC,1200 mAh hybrid pouch
+lithium-ion,Activated carbon + pitch-derived PC800,30.0,PC,Hybrid pouch
+lithium-ion,Activated carbon + SiOx/graphite,29.3,SIO,Hybrid pouch
+lithium-ion,HAC-400 + hard carbon,28.3,HAC,Hybrid pouch
+lithium-ion,Raw activated carbon + hard carbon,22.7,HAC,Hybrid pouch

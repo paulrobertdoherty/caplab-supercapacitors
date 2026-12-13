@@ -1,0 +1,26 @@
+{
+  "footprint_cm2": 100,
+  "max_core_mm": 10,
+  "max_film_um": 150,
+  "package_g": 5.0,
+  "tabs_g": 1.0,
+  "foil_area_ratio": 1.04,
+  "separator_area_ratio": 1.10,
+  "foil_um": [10, 12, 15, 17, 20],
+  "separators": [
+    {"name": "polyolefin 9",  "um": 9,  "porosity": 0.4,  "solid_g_ml": 0.92},
+    {"name": "polyolefin 16", "um": 16, "porosity": 0.45, "solid_g_ml": 0.92},
+    {"name": "polyolefin 25", "um": 25, "porosity": 0.45, "solid_g_ml": 0.92},
+    {"name": "cellulose 30",  "um": 30, "porosity": 0.73, "solid_g_ml": 1.5}
+  ],
+  "faces_per_inner_foil": [1, 2],
+  "gaps": {"min": 1, "max": 160, "step": 1},
+  "loading_step_mg_cm2": 0.1,
+  "scenarios": {
+    "reference": {"foil_min": 15, "sep_min": 16, "ions": 2, "wet": 1.10, "keep_fill": true,  "voltage": 1, "retention": 1, "hardware": 1},
+    "light":     {"foil_min": 10, "sep_min": 9,  "ions": 2, "wet": 1.10, "keep_fill": true,  "voltage": 1, "retention": 1, "hardware": 1},
+    "lean":      {"foil_min": 10, "sep_min": 9,  "ions": 2, "wet": 1.10, "keep_fill": false, "voltage": 1, "retention": 1, "hardware": 1},
+    "reserve":   {"foil_min": 15, "sep_min": 16, "ions": 1.5,"wet":1.10, "keep_fill": true,  "voltage": 1, "retention": 1, "hardware": 1},
+    "stress":    {"foil_min": 17, "sep_min": 25, "ions": 2.5,"wet":1.15, "keep_fill": true,  "voltage": 0.9, "retention": 0.85, "hardware": 1.25}
+  }
+}
