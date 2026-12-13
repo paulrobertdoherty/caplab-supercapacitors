@@ -1,0 +1,22 @@
+id,material,T_K,nm,g_cm3,MV_m,k,J_cm3,basis,source
+D150,CVD diamond,298,150,3.52,400,5.7,,linear,diamond
+D2000,CVD diamond,298,2000,3.52,100,5.7,,linear,diamond
+D200-test,Diamond high-field report,298,200,3.52,2500,5.7,,exception,diamond
+A4,Aluminum oxide,298,4.5,3.2,1200,4.9,,linear,alumina
+A8,Aluminum oxide,298,8.3,3.2,807.228916,5.7,,linear,alumina
+A22,Aluminum oxide,298,22,3.2,650,7.4,,linear,alumina
+A59,Aluminum oxide,298,59,3.2,694.915254,10.3,,linear,alumina
+BN20,h-BN film,298,20,2.18,240,3.4,,linear,boron
+BN8,h-BN single crystal,298,8,2.18,800,3.4,,linear,boron
+BN3-test,h-BN local probe,298,3,2.18,2100,3.4,,exception,boron
+HF62,Hafnium oxide,298,62,9.7,548.387097,18.7,,linear,hafnia
+BHO12,Amorphous Ba–Hf–O,298,30,9,1200,,155,discharge,hafnia
+PVDF,Unfilled P(VDF-HFP),298,5000,1.77,649,,18.4,discharge,polymers
+CNO,Calcium niobate / P(VDF-HFP),298,5000,1.78,853,,35.9,discharge,polymers
+BN-PVDF,Boron nitride / PVDF,298,5000,1.78,755.94,,15.66,discharge,polymers
+PP298,Polypropylene,298,5000,0.91,695.4,2.2,,linear,cryogenics
+PP77,Polypropylene,77,5000,0.91,1031.1,2.2,,linear,cryogenics
+ST295,Strontium titanate,295,8300,5.116,44,,2.1,integral,cryogenics
+ST77,Strontium titanate,77,8300,5.116,77,,4.9,integral,cryogenics
+HE4,Liquid helium,4.01,440000,0.129,52.5,1.05077,,liquid,helium
+HE2,Liquid helium,1.77,440000,0.1453,55.1,1.05732,,liquid,helium

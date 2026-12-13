@@ -1,0 +1,21 @@
+{
+  "area_cm2": 100,
+  "overlap": 0.9,
+  "package_g": 5,
+  "tabs_g": 1,
+  "core_mm": 10,
+  "aluminum_nm": [20, 50, 100, 250],
+  "graphene_layers": [1, 2, 3, 4, 6, 8, 12],
+  "graphene_uF_cm2_per_layer": 3,
+  "steel_um": [25, 50, 100],
+  "cases": {
+    "reference": {"fraction": 0.60, "layers": 1000, "cooling_g": 100},
+    "shared": {"fraction": 0.60, "layers": 1000, "cooling_g": 0},
+    "dedicated": {"fraction": 0.60, "layers": 1000, "cooling_g": 1000},
+    "stress": {"fraction": 0.40, "layers": 1000, "cooling_g": 100, "polymer_exponent": 3},
+    "high": {"fraction": 0.80, "layers": 1000, "cooling_g": 100},
+    "limited": {"fraction": 0.60, "layers": 1000, "cooling_g": 100, "max_V": 100},
+    "area": {"fraction": 0.60, "layers": 1000, "cooling_g": 100, "weibull": 15},
+    "deep": {"fraction": 0.60, "layers": 10000, "cooling_g": 100}
+  }
+}

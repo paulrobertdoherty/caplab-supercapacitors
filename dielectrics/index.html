@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CapLab · Dielectric comparison</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .controls{display:flex;align-items:center;flex-wrap:wrap;gap:15px 24px}
+  .controls label{display:flex;align-items:center;gap:5px;font-size:14px}
+  input{accent-color:#087365}
+  .controls span{color:var(--dim);margin-right:auto}
+  .list{max-height:825px;overflow:auto;margin:0 -10px;padding:0 6px}
+  #rank button{padding:9px 12px}
+  .pair{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:12px}
+  .pair b{white-space:nowrap}
+  .pair span{font-size:14px}
+  .callout{border-left:3px solid #cd8428;padding:8px 14px;background:#fff6e7;margin:10px 0;font-size:14px}
+  .badge{color:#a84916}
+  .compare h2{margin-top:12px}
+  #summary{margin:12px 0 18px;max-width:85ch}
+  @media(max-width:820px){.list{max-height:380px}.columns{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><nav><strong>CapLab</strong>
+<a href="../index.html">Carbon cells</a><a href="results/rankings.csv" download>Results ↓</a>
+</nav></header>
+<main>
+  <section class="intro">
+    <div><p class="eyebrow">Electrostatic storage &nbsp; / &nbsp; Multilayer capacitors</p>
+      <h1>Dielectrics by mass</h1>
+      <p class="sub">Compare complete modeled stacks, from diamond films to liquid helium.</p>
+    </div>
+    <label class="select">Scenario<select id="case"></select></label>
+  </section>
+  <div class="controls">
+    <span id="counts"></span>
+    <label><input type="checkbox" id="examples">Include exceptional field reports</label>
+  </div>
+  <p id="summary"></p>
+  <div class="columns">
+    <article class="panel">
+      <div class="barTitle"><h2>Modeled stack</h2><span>Wh/kg</span></div>
+      <div class="list" id="rank"></div>
+      <p class="foot">Select a film to inspect the winning electrodes and mass budget. Bars use a linear scale within the scenario. The full set of materials is scrollable.</p>
+    </article>
+    <div aria-live="polite">
+      <article class="panel focus" id="focus"></article>
+      <article class="panel compare" id="detail"></article>
+      <article class="panel" id="context"></article>
+    </div>
+  </div>
+  <article class="panel">
+    <h2>How to read the estimates</h2>
+    <p class="foot">The screen combines measured film properties with assumed area, packaging, field margins and electrode designs. Lower-field energies for nonlinear films use approximate scaling. Small test samples may tolerate higher fields than large stacks. No row establishes an operating rating.</p>
+    <p class="foot">For context, CapLab's reference carbon supercapacitor projects 33.71 Wh/kg at 3.5 V. The dielectric estimates use stored energy for linear materials and a discharge-energy proxy for polymer and Ba–Hf–O films. Leakage, yield, converter mass and refrigeration energy are excluded.</p>
+    <p class="foot"><a href="README.md">Read the study</a> &nbsp; / &nbsp; <a href="SOURCES.md">Trace measurements and assumptions</a></p>
+  </article>
+</main>
+<noscript>Enable JavaScript or open results/rankings.csv.</noscript>
+<script src="results/study.js"></script>
+<script src="view.js"></script>
+</body>
+</html>

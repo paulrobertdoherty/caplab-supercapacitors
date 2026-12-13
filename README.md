@@ -8,6 +8,10 @@ If a battery-type negative electrode is acceptable, the strongest whole-cell res
 
 [Open the data sources](SOURCES.md) · [Read the model](MODEL.md) · [Inspect the rankings](results/rankings.csv) · [Download the project](https://github.com/paulrobertdoherty/caplab-supercapacitors/archive/refs/heads/main.zip)
 
+## [Dielectric capacitor study](dielectrics/README.md)
+
+The second search examines diamond, aluminum oxide, h-BN, hafnia, polymer composites and cryogenic alternatives including liquid helium. The leading reference estimate is **1.70 Wh/kg** for calcium niobate nanosheets in a fluoropolymer. A separate high-field diamond extrapolation would reach 2.15 Wh/kg if a reported small-device result transfers to larger stacks. [Review the assumptions](dielectrics/SOURCES.md) or open the [offline dielectric explorer](dielectrics/index.html) after downloading the project.
+
 ## What changes the winner?
 
 | Pouch design | Modeled Wh/kg | What would have to hold |
